@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "CCS Synthetic Dataset: Content-Free Device-State Telemetry for Digital-Arrest Fraud Detection"
+type: dataset
+authors:
+  - family-names: Pushpalakshmi
+    given-names: R.
+    orcid: "https://orcid.org/0000-0003-0672-9209"
+    affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology, Vellore, India"
+    email: pushpalakshmi.r@vit.ac.in
+version: "1.0.0"
+date-released: "2026-10-15"
+license: CC-BY-4.0
+keywords:
+  - digital arrest
+  - scam detection
+  - social engineering
+  - mobile security
+  - synthetic dataset
